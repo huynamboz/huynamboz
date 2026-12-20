@@ -9,7 +9,7 @@ Hi, I'm huynamboz [Huynam]! <a href="https://hinam.nuxt.dev/">hinam.nuxt.dev </a
 
 [![](https://komarev.com/ghpvc/?username=huynamboz)](https://hinam.nuxt.dev/)
 
-<h2 align="center">📍 Now building: Mosey</h2>
+<h2 align="center">📍 Now building: <a href="https://moseydaily.online/">Mosey</a></h2>
 <p align="center">
   <a href="https://moseydaily.online/"><img src="https://moseydaily.online/img/og-en.jpg" alt="Mosey: an iPhone app that pins every photo on the map where you took it" width="760"></a>
 </p>
