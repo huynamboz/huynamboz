@@ -8,6 +8,22 @@ Hi, I'm huynamboz [Huynam]! <a href="https://hinam.nuxt.dev/">hinam.nuxt.dev </a
 </p>
 
 [![](https://komarev.com/ghpvc/?username=huynamboz)](https://hinam.nuxt.dev/)
+
+<h2 align="center">📍 Now building: Mosey</h2>
+<p align="center">
+  <a href="https://moseydaily.online/"><img src="https://moseydaily.online/img/og-en.jpg" alt="Mosey: an iPhone app that pins every photo on the map where you took it" width="760"></a>
+</p>
+<p align="center">
+  <b>Pin your moments where they happen.</b> An iPhone &amp; iPad app: snap a photo and it lands on the map right where you stand.<br>
+  Add friends with a code and see each other's moments on one private map. No ads, no tracking.
+</p>
+<p align="center">
+  <a href="https://moseydaily.online/"><img src="https://img.shields.io/badge/Website-moseydaily.online-FFD35C?style=for-the-badge&labelColor=5B4A68" alt="Website: moseydaily.online"></a>
+  <a href="https://moseydaily.online/"><img src="https://img.shields.io/badge/iPhone%20%26%20iPad-iOS%2017%2B-5B4A68?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone and iPad, iOS 17 or later"></a>
+  <a href="https://moseydaily.online/"><img src="https://img.shields.io/badge/App%20Store-coming%20soon-F4987F?style=for-the-badge&logo=appstore&logoColor=white" alt="Coming soon to the App Store"></a>
+  <a href="https://moseydaily.online/vi/"><img src="https://img.shields.io/badge/Ti%E1%BA%BFng%20Vi%E1%BB%87t-moseydaily.online%2Fvi-9ED6E0?style=for-the-badge&labelColor=5B4A68" alt="Trang tiếng Việt"></a>
+</p>
+
 ```
 huynamboz@github
 
@@ -25,4 +41,5 @@ huynamboz@github
 - [x] Vue3 npm package drag to scroll <a href="https://www.npmjs.com/package/vue-drag-scroller" target="_blank">Vue drag scroller </a>
 - [x] Vue fabric whiteboard <a href="https://github.com/huynamboz/mindrawer">Mindrawer</a>
 - [x] DevMock - Create Mock APIs & Mock Backend for Frontend Development <a href="https://devmock.dev">DevMock</a>
+- [ ] Mosey - iPhone app that pins your photos on the map where you took them, in App Store review <a href="https://moseydaily.online" target="_blank">moseydaily.online</a>
 - [ ] Vocatee - Vietnamese learning App
